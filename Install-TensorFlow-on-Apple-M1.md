@@ -1,4 +1,4 @@
-This page shows how to install TensorFlow on an Apple M1 machine.
+This page shows how to install `TensorFlow` on an `Apple M1` machine.
 
 1. First, download `osx-arm64` platform for Apple Silicon [here](https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-MacOSX-arm64.sh) and Run `~/Downloads/Miniforge3-MacOSX-arm64.sh` on terminal. This will install a conda environment with python and conda in it.
 2. Download TensorFlow modified for macos [here](https://github.com/apple/tensorflow_macos/releases/download/v0.1alpha0/tensorflow_macos-0.1alpha0.tar.gz).
