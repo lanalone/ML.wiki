@@ -7,13 +7,13 @@ This page shows how to install `TensorFlow` on an `Apple M1` machine.
    on terminal. This will install a conda environment with python and conda in it.
 
 2. Download TensorFlow modified for macos [here](https://github.com/apple/tensorflow_macos/releases/download/v0.1alpha0/tensorflow_macos-0.1alpha0.tar.gz).
-3. creat conda enviriment named `env`:
+3. creat conda enviriment named `tf_env`:
    ```
    conda create --name env python=3.8
    ```
-   activate `env` by :
+   activate `tf_env` by :
    ```
-   source activate env
+   source activate tf_env
    ```
 4. Install tensorflow:
    ```
